@@ -1,0 +1,20 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="Bootstrap_Flask" />
+          <option value="Requests" />
+          <option value="WTForms" />
+          <option value="Flask_WTF" />
+          <option value="Werkzeug" />
+          <option value="Flask" />
+          <option value="flask_sqlalchemy" />
+          <option value="SQLAlchemy" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>
